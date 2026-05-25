@@ -1,0 +1,6 @@
+{
+  "name": "CipherChat",
+  "description": "An end-to-end encrypted real-time chat with Google Authenticator TOTP auth, multimedia capabilities, and AES encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
